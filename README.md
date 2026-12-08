@@ -31,6 +31,7 @@ Learning: `SIEM` `Sigma` `Log Analysis` `Incident Triage`
 - Microsoft Certified: Azure Data Scientist Associate
 - Google Cybersecurity Certificate
 - Claude Certified Developer - Foundations (Anthropic, Dec 2026)
+- Claude Certified Associate - Foundations
 
 ## 📫 Connect
 [LinkedIn](https://linkedin.com/in/shubham-mhaskesap)
