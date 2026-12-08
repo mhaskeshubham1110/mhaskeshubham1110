@@ -34,4 +34,4 @@ Learning: `SIEM` `Sigma` `Log Analysis` `Incident Triage`
 - Claude Certified Associate - Foundations
 
 ## 📫 Connect
-[LinkedIn](https://linkedin.com/in/shubham-mhaskesap)
+[LinkedIn](https://www.linkedin.com/in/shubham-mhaske-sap)
