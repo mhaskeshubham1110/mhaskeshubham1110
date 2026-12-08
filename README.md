@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shubham Mhaske 👋
+**Cyber Security Analyst | SOC Monitoring · Risk Assessment · AppSec**
 
-<!--
-**mhaskeshubham1110/mhaskeshubham1110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at TCS on security for a large public-sector banking application serving 10M+ users, bridging business, technology and security teams.
 
-Here are some ideas to get you started:
+## 🔍 What I do
+- SIEM monitoring and incident triage
+- Information risk assessments and DLP governance
+- Mobile app security testing (OWASP Top 10)
+- SAST in sprint reviews for Secure SDLC
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+`SIEM Triage` `DLP` `Risk Management` `OWASP Top 10` `SAST` `Penetration Testing` `Ethical Hacking` `Linux` `Python`
+
+## 🎓 Certifications
+- Google Cybersecurity Professional Certificate (8 courses)
+- Cyber Security 101
+
+## 🏆 Highlights
+- 🥇 1st Prize, National Level CTF Hackathon
+- PG Diploma in IT Infrastructure, Systems & Security (CDAC), Best Outgoing Student
+
+## 📫 Connect
+[LinkedIn](https://linkedin.com/in/shubham-mhaske-developer)
