@@ -1,32 +1,36 @@
 # Hi, I'm Shubham Mhaske 👋
-**Cyber Security Analyst | SOC Monitoring · Risk Assessment · AppSec**
+**SAP S/4HANA EAM & Master Data Governance Specialist | Building toward a SOC / cybersecurity role**
 
-I work at TCS on security for a large public-sector banking application serving 10M+ users, bridging business, technology and security teams.
+At TCS I manage plant-maintenance master data in SAP S/4HANA for global manufacturing plants (~350 master data change requests), with L2 support, SLA tracking and root-cause analysis. I'm now building hands-on blue-team skills to move into a SOC analyst role.
 
-## 🔍 What I do
-- SIEM monitoring and incident triage
-- Information risk assessments and DLP governance
-- Mobile app security testing (OWASP Top 10)
-- SAST in sprint reviews for Secure SDLC
+## 🏭 What I do today
+- Master data governance: Functional Locations, Equipment, Work Centers, BOMs
+- L2 incident support with ITSM ticket and SLA/ageing tracking
+- Root-cause analysis, UAT and post-go-live hypercare
+
+## 🔄 Moving into security
+- PG Diploma in IT Infrastructure, Systems & Security (CDAC)
+- Google Cybersecurity Certificate
+- 🥇 1st Prize, National Level CTF Hackathon
+- Currently learning: SIEM, log analysis, detection rules, MITRE ATT&CK
 
 ## 🛠️ Skills
-`SIEM Triage` `DLP` `Risk Management` `OWASP Top 10` `SAST` `Penetration Testing` `Ethical Hacking` `Linux` `Python`
+`SAP S/4HANA EAM/PM` `Master Data Governance` `ITSM` `Python` `Linux` `Azure`
 
-## 🎓 Certifications
-- Google Cybersecurity Professional Certificate (8 courses)
-- Cyber Security 101
+Learning: `SIEM` `Sigma` `Log Analysis` `Incident Triage`
 
-## 🧪 Projects
+## 🧪 Learning projects
 | Project | What it is |
 |---------|-----------|
-| [sigma-detection-rules](https://github.com/mhaskeshubham1110/sigma-detection-rules) | Sigma rules mapped to MITRE ATT&CK: encoded PowerShell, schtasks persistence, log clearing |
-| [soc-log-triage](https://github.com/mhaskeshubham1110/soc-log-triage) | Python script that ranks failing SSH logins and flags likely brute force |
-| [mobile-app-security-notes](https://github.com/mhaskeshubham1110/mobile-app-security-notes) | OWASP Mobile Top 10 and MASVS testing checklist |
+| [sigma-detection-rules](https://github.com/mhaskeshubham1110/sigma-detection-rules) | Sigma rules mapped to MITRE ATT&CK |
+| [soc-log-triage](https://github.com/mhaskeshubham1110/soc-log-triage) | Python script that flags SSH brute-force patterns |
+| [mobile-app-security-notes](https://github.com/mhaskeshubham1110/mobile-app-security-notes) | OWASP Mobile Top 10 / MASVS checklist |
 | [siem-home-lab](https://github.com/mhaskeshubham1110/siem-home-lab) | Wazuh SIEM home lab (in progress) |
 
-## 🏆 Highlights
-- 🥇 1st Prize, National Level CTF Hackathon
-- PG Diploma in IT Infrastructure, Systems & Security (CDAC), Best Outgoing Student
+## 🎓 Certifications
+- Microsoft Certified: Azure Data Scientist Associate
+- Google Cybersecurity Certificate
+- Claude Certified Developer - Foundations (Anthropic, Dec 2026)
 
 ## 📫 Connect
-[LinkedIn](https://linkedin.com/in/shubham-mhaske-developer)
+[LinkedIn](https://linkedin.com/in/shubham-mhaskesap)
