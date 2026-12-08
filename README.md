@@ -16,6 +16,14 @@ I work at TCS on security for a large public-sector banking application serving 
 - Google Cybersecurity Professional Certificate (8 courses)
 - Cyber Security 101
 
+## 🧪 Projects
+| Project | What it is |
+|---------|-----------|
+| [sigma-detection-rules](https://github.com/mhaskeshubham1110/sigma-detection-rules) | Sigma rules mapped to MITRE ATT&CK: encoded PowerShell, schtasks persistence, log clearing |
+| [soc-log-triage](https://github.com/mhaskeshubham1110/soc-log-triage) | Python script that ranks failing SSH logins and flags likely brute force |
+| [mobile-app-security-notes](https://github.com/mhaskeshubham1110/mobile-app-security-notes) | OWASP Mobile Top 10 and MASVS testing checklist |
+| [siem-home-lab](https://github.com/mhaskeshubham1110/siem-home-lab) | Wazuh SIEM home lab (in progress) |
+
 ## 🏆 Highlights
 - 🥇 1st Prize, National Level CTF Hackathon
 - PG Diploma in IT Infrastructure, Systems & Security (CDAC), Best Outgoing Student
